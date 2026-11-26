@@ -1,0 +1,22 @@
+title: "Web Servers Explained: Understanding Apache and Nginx"
+description: "A beginner-friendly technical blog on how web servers work and how Apache and Nginx differ."
+
+url: "https://sujan6288.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true
+  syntax_highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
